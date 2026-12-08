@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Ejecutables y empaquetado (el .exe va en Releases, no en el repo)
+build/
+dist/
+*.exe
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
