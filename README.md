@@ -85,3 +85,5 @@ Los estilos gráficos del juego fueron creados desde cero.
 
 **Alvaro Benjamin Huanca Grimaldez**
 [LinkedIn](https://www.linkedin.com/in/alvaro-huancagb) · [GitHub](https://github.com/xBenyax)
+
+**Grupo Error 1198** | Documentación
