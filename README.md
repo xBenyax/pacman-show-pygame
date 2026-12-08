@@ -79,7 +79,7 @@ Los estilos gráficos del juego fueron creados desde cero.
 |---|---|---|
 | Música | Pac-Man World Rally | Bajo Terminos de Bandai Namco |
 | Efectos de sonido | Pixabay | Bajo Terminos de Pixabay |
-| Recursos | Alvaro Benjamin Huanca Grimaldez | CC BY 4.0. |
+| Fuente Pixelada | Press_Start_2P | OFL.txt |
 
 ## 👤 Autor
 
